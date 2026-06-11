@@ -1,0 +1,153 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family:
+    "Roboto" "JetBrains Mono",
+    sans-serif,
+    monospace;
+}
+
+body {
+  background-image: url("/dist/src/img/bg.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+}
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 45px;
+  font-family: "Roboto", sans-serif;
+}
+
+.navbar .logo {
+  color: white;
+  font-size: 20px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+}
+
+.navbar .logo a {
+  color: white;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+}
+
+.navbar .logo a:hover {
+  color: #1793d1;
+}
+.navbar .logo-img {
+  padding-left: 10px;
+  width: 50px;
+  height: 50px;
+  margin-right: 10px;
+  filter: invert(1);
+  -webkit-filter: invert(1);
+}
+
+.navbar .nav-links {
+  list-style: none;
+  display: flex;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar .nav-links li {
+  margin-left: 20px;
+  padding-right: 20px;
+}
+
+.navbar .nav-links li a {
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.navbar .nav-links li a:hover {
+  color: #1793d1;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: left;
+  width: 100%;
+  font-family: "JetBrains Mono", monospace;
+  flex: 0.5;
+}
+
+.container h1 span {
+  color: #1793d1;
+}
+.container h1 {
+  color: white;
+  font-size: 48px;
+  /* margin-bottom: 20px; */
+}
+
+.container .name {
+  color: white;
+  font-size: 20px;
+  margin-bottom: 20px;
+  max-width: 600px;
+}
+
+.container p {
+  color: white;
+  font-size: 18px;
+  margin-bottom: 15px;
+  max-width: 600px;
+  text-align: center;
+}
+
+.container h5 {
+  color: white;
+  font-weight: light;
+  margin-bottom: 10px;
+}
+
+.container a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.container a span:hover {
+  color: #1793d1;
+}
+
+.container .svg {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+}
+.container .svg a {
+  width: 24px;
+  height: 24px;
+  filter: invert(1);
+  -webkit-filter: invert(1);
+  display: flex;
+}
+
+footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Roboto", sans-serif;
+  padding-top: 150px;
+}
+footer p {
+  color: white;
+  font-size: 14px;
+}
